@@ -52,7 +52,7 @@ in §8 (Glossary). The short version:
 | Boilerplate paragraphs (consent, advisory, attestation) | **SmartText** |
 | A whole exam form | **SmartPhrase** (or NoteWriter macro / SmartForm) that assembles the SmartLists + SmartText |
 | "Normal" preset buttons | **SmartPhrase defaults** or a one-click "normal" SmartPhrase variant |
-| Auto-calculated interpretation, conditional show/hide, auto "Views obtained" | **SmartForm logic** (see §3.7 / §8 for feasibility notes) |
+| Auto-calculated interpretation, conditional show/hide, auto "Views obtained" | **SmartForm logic** (see §3.7 for feasibility notes) |
 
 ---
 
@@ -125,8 +125,8 @@ Several forms derive content automatically from the findings:
 > **SmartForm** with conditional logic, or can be approximated with NoteWriter buttons /
 > multiple SmartPhrase variants. If full auto-calc is not feasible in the first build, the
 > acceptable fallback is to make Interpretation a **manual single/multi-select SmartList** with
-> the same option list, and to always show conditional elements. Please flag in §10 which
-> approach you'll take so we can confirm it's clinically acceptable.
+> the same option list, and to always show conditional elements. Please confirm with the
+> requesting group which approach you'll take so we can verify it's clinically acceptable.
 
 ### 3.8 CPT / charge capture
 
@@ -665,24 +665,6 @@ For each of the six exams, the Epic build is accepted when:
    fetal-biometry) and the auto-derived content behave as in §3.7 — or per the agreed fallback.
 8. Provider/header and attestation boilerplate render as in §4.
 9. Consent/Standard-Precautions/Time-out block is **omitted** in v1 (match the demo).
-
----
-
-## 13. Open questions for the build team
-
-1. **CPT capture:** should the CPT lines also drop charges via Cogito, or remain reference text
-   in the note (current demo behavior)?
-2. **Auto-calculation vs. manual:** are auto-interpretation (FAST, DVT), auto "Views obtained"
-   (FAST), and auto "Side" (DVT) feasible in your chosen build object, or should they be manual
-   SmartLists in v1? (See §3.7.)
-3. **Conditional reveal:** confirm the approach for show/hide elements (SmartForm conditional
-   sections vs. always-shown). 
-4. **Provider/date sourcing:** confirm the performing/authorizing provider and date/time pull
-   from Epic context rather than free text.
-5. **Build object preference:** SmartForm vs. NoteWriter macro vs. SmartPhrase-with-SmartLists —
-   which do you recommend given the conditional logic, and do you want one build pattern across
-   all six?
-6. **Consent block:** keep disabled (v1), or enable per-exam now?
 
 ---
 
